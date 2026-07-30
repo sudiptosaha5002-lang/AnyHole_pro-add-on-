@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 AnyHole Pro
 Hey there! Welcome to AnyHole Pro, your new favorite tool for punching perfect, razor-sharp holes in Blender without the usual Boolean headaches.
 
@@ -40,3 +41,7 @@ Left-click anywhere on your object. (If you change your mind, just Right-click t
 
 Enjoy cutting up your meshes, and happy blending!
 — Created by Sudipto Saha
+=======
+# AnyHole_pro add-on
+Transform your 3D workflow with MeshPunch, the ultimate Blender add-on engineered for deep-piercing, click-to-cut operations and internal hole generation. Whether working in Object or Edit mode, this tool converts your cursor into a high-precision cutting machine capable of instantly punching perfectly aligned holes into any mesh surface.
+>>>>>>> 63b510087994cfab628689f9e6a4e08e6db7cf29
